@@ -17,6 +17,7 @@ https://cgpeers.to/ 学CG相关有此网站足够，不开放注册，一般每�
 https://www.aigei.com/course/ 可免费看很多付费教程<br>
 https://www.imooc.com/ 慕课网，学计算机不错，正版较贵最好组团购买<br>
 https://www.aboutcg.org CG行业教程，国内最知名平台，学生建议组团购买<br>
+https://gameinstitute.qq.com/ 腾讯游戏学院，VR跟游戏很多东西是通的，建议关注<br>
 
 ***
 
