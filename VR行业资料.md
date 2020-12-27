@@ -1,4 +1,4 @@
-### 书籍：<br>
+### 书籍：
 [虚拟现实-斯凯·奈特](https://book.douban.com/subject/26893485) <br>
 [VR革命：虚拟现实将如何改变我们的生活](https://book.douban.com/subject/26904846/)
 
@@ -17,7 +17,7 @@ https://www.aigei.com/course/ 可免费看很多付费教程<br>
 
 ***
 
-研究报告：
+### 研究报告：
 [中国虚拟现实（VR）行业研究报告2016](http://xqdoc.imedao.com/1545b71890428223feee626f.pdf)<br>
 [中国虚拟现实（VR）行业研究报告2017](https://p4.taihuoniao.com/trend_report/190929/5d905ffa7b25dd0ea8dffa11)<br>
 [5G产业应用之AR/VR行业研究](https://www.vzkoo.com/doc/2719.html)<br>
