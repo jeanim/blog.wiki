@@ -9,6 +9,10 @@ VR行业涉及 计算机 仿生学 图形学 艺术学，目前相关技术大�
 
 ***
 
+### 行业应用
+[[UnrealOpenDay2020]虚幻引擎在各行各业的典型应用案例](https://www.bilibili.com/video/BV1Q64y1f7cU)
+***
+
 ### 书籍：
 [虚拟现实-斯凯·奈特](https://book.douban.com/subject/26893485) <br>
 [VR革命：虚拟现实将如何改变我们的生活](https://book.douban.com/subject/26904846/)
