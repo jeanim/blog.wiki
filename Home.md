@@ -1,0 +1,18 @@
+书籍：<br>
+[虚拟现实-斯凯·奈特](https://book.douban.com/subject/26893485) <br>
+[VR革命：虚拟现实将如何改变我们的生活](https://book.douban.com/subject/26904846/)
+
+课程：
+[虚拟现实原理与实践](http://www.icourse163.org/course/CUC-1450801239)<br>
+[UE4虚幻引擎VR交互虚拟漫游完全流程教学](https://www.aboutcg.org/courseDetails/255/introduce)
+[UE4虚幻引擎-IOS增强现实AR塔防游戏《狂欢沙滩》完全教程](https://www.aboutcg.org/courseDetails/363/introduce)
+[UE4与IOS AR增强现实APP开发初级实战教学](https://www.aboutcg.org/courseDetails/344/introduce)
+
+教程平台：
+https://www.aigei.com/course/ 可免费看很多付费教程
+
+研究报告：
+[中国虚拟现实（VR）行业研究报告2016](http://xqdoc.imedao.com/1545b71890428223feee626f.pdf)
+[中国虚拟现实（VR）行业研究报告2017](https://p4.taihuoniao.com/trend_report/190929/5d905ffa7b25dd0ea8dffa11)
+[5G产业应用之AR/VR行业研究](https://www.vzkoo.com/doc/2719.html)
+[虚拟现实产业发展白皮书（2019 年）](http://stock.tianyancha.com/ResearchReport/eastmoney/4d02bc0b5dd5e848b34f3d8a03ff367e.pdf)
