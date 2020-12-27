@@ -13,7 +13,7 @@
 ***
 
 ### 教程平台：
-https://cgpeers.to/ 学CG相关有此网站足够，不开放注册，一般每月1号开放72小时
+https://cgpeers.to/ 学CG相关有此网站足够，不开放注册，一般每月1号开放72小时<br>
 https://www.aigei.com/course/ 可免费看很多付费教程<br>
 https://www.imooc.com/ 慕课网，学计算机不错，正版较贵最好组团购买<br>
 https://www.aboutcg.org CG行业教程，国内最知名平台，学生建议组团购买<br>
